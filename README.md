@@ -2,7 +2,7 @@
 
 *Khadidiatou Datt Dia, MS Information Systems & AI, Johns Hopkins University*
 
-This is a public-data demonstration of the precursor-based forecasting method Khadidiatou Dia built for the UN Aviation Safety Section, applied to U.S. aviation. It combines NTSB accident and incident records with NASA ASRS voluntary near-miss reports.
+This is an independent, personal research prototype that applies precursor-based forecasting to U.S. aviation. It combines NTSB accident and incident records with NASA ASRS voluntary near-miss reports, and uses only those public datasets. It is not affiliated with or endorsed by the United Nations and contains no UN data or code.
 
 **Status (24 Nov 2026):** v2 runs end to end. It uses NTSB data for 2008–2026 (about 25,500 U.S. cases) and NASA ASRS for January 2009–November 2026: 14,281 near mid-air (NMAC), airborne conflict and runway incursion reports.
 

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite it as below."
+title: "Forecasting U.S. High-Risk Aviation Occurrences with Near-Miss Precursors"
+type: software
+authors:
+  - family-names: Dia
+    given-names: Khadidiatou Datt
+    affiliation: "Johns Hopkins University"
+repository-code: "https://github.com/kdia5/us-aviation-safety-forecast"
+license: MIT
+version: "2.0"
+date-released: "2026-11-24"
+keywords:
+  - aviation safety
+  - forecasting
+  - NASA ASRS
+  - NTSB
+  - near mid-air collision
+  - runway incursion
