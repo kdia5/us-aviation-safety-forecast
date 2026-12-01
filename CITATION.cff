@@ -6,6 +6,7 @@ authors:
   - family-names: Dia
     given-names: Khadidiatou Datt
     affiliation: "Johns Hopkins University"
+doi: "10.5281/zenodo.24701482"
 repository-code: "https://github.com/kdia5/us-aviation-safety-forecast"
 license: MIT
 version: "2.0"
